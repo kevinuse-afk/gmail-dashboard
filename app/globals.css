@@ -1,0 +1,44 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css");
+
+:root {
+  --bg:        oklch(13% 0.01 250);
+  --bg-2:      oklch(15% 0.012 250);
+  --surface:   oklch(17% 0.013 250);
+  --surface-2: oklch(20% 0.014 250);
+  --border:    oklch(26% 0.015 250);
+  --accent:    oklch(82% 0.18 142);
+  --accent-2:  oklch(72% 0.16 28);
+  --accent-3:  oklch(75% 0.14 250);
+  --accent-4:  oklch(82% 0.14 80);
+  --text:      oklch(96% 0 0);
+  --text-dim:  oklch(72% 0.008 250);
+  --text-mute: oklch(52% 0.012 250);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { font-size: 14px; }
+
+body {
+  font-family: "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background-color: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  background-image:
+    radial-gradient(ellipse 70% 50% at 15% 10%,
+      color-mix(in oklch, var(--accent) 8%, transparent) 0%,
+      transparent 60%),
+    radial-gradient(ellipse 60% 45% at 85% 85%,
+      color-mix(in oklch, var(--accent-2) 7%, transparent) 0%,
+      transparent 55%);
+}
+
+code, .mono {
+  font-family: "Geist Mono", "SF Mono", "Fira Mono", monospace;
+}
+
+/* scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
